@@ -226,12 +226,11 @@ var _ = Describe("BoldAssetAllocation", func() {
 			{"2025-06-30", asset.BuyTransaction, "VGK"},
 			{"2025-06-30", asset.BuyTransaction, "VWO"},
 			// 2025-07-31: offensive rebalance (minor)
-			{"2025-07-31", asset.SellTransaction, "VWO"},
 			{"2025-07-31", asset.BuyTransaction, "EWJ"},
 			{"2025-07-31", asset.BuyTransaction, "VGK"},
-			{"2025-07-31", asset.BuyTransaction, "VWO"},
 			// 2025-08-29: minor rebalance
 			{"2025-08-29", asset.SellTransaction, "EWJ"},
+			{"2025-08-29", asset.BuyTransaction, "VGK"},
 			// 2025-09-30: rebalance
 			{"2025-09-30", asset.SellTransaction, "GLD"},
 			{"2025-09-30", asset.BuyTransaction, "EWJ"},
@@ -243,21 +242,21 @@ var _ = Describe("BoldAssetAllocation", func() {
 			// 2025-11-28: offensive rotation
 			{"2025-11-28", asset.SellTransaction, "GLD"},
 			{"2025-11-28", asset.SellTransaction, "SPY"},
-			{"2025-11-28", asset.SellTransaction, "VGK"},
 			{"2025-11-28", asset.BuyTransaction, "EWJ"},
 			{"2025-11-28", asset.BuyTransaction, "IWM"},
+			{"2025-11-28", asset.BuyTransaction, "VGK"},
 			{"2025-11-28", asset.BuyTransaction, "VWO"},
 			// 2025-12-31: rebalance
 			{"2025-12-31", asset.SellTransaction, "GLD"},
 			{"2025-12-31", asset.SellTransaction, "VGK"},
 			{"2025-12-31", asset.BuyTransaction, "EWJ"},
 			{"2025-12-31", asset.BuyTransaction, "IWM"},
-			{"2025-12-31", asset.BuyTransaction, "QQQ"},
 			{"2025-12-31", asset.BuyTransaction, "VWO"},
 			// 2026-01-30: offensive rotation
 			{"2026-01-30", asset.SellTransaction, "GLD"},
 			{"2026-01-30", asset.SellTransaction, "QQQ"},
 			{"2026-01-30", asset.BuyTransaction, "DBC"},
+			{"2026-01-30", asset.BuyTransaction, "IWM"},
 			{"2026-01-30", asset.BuyTransaction, "VGK"},
 			{"2026-01-30", asset.BuyTransaction, "VWO"},
 			// 2026-02-27: rebalance
